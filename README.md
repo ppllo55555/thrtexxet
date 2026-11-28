@@ -5,8 +5,8 @@
 | **Colegio** | IPET Nº 249 "Nicolás Copérnico" – Córdoba |
 | **Especialidad** | Informática |
 | **Asignatura** | Laboratorio de Programación |
-| **Curso** | 6° G |
-| **Año** | 2026 |
+|               **Curso** | 6° G |
+|            **Año** | 2026 |
 | **Alumno** | _Kevin Romero_ |
 | **Trabajo** | Trabajo Práctico Recuperatorio: Personalización y Despliegue de *Icy Tower* |
 
@@ -21,7 +21,7 @@ Este proyecto es una adaptación del juego **Icy Tower** (HTML, CSS y JavaScript
 Toda la lógica del juego, el sistema de usuarios y la estructura base pertenecen al proyecto original y a sus colaboradores.
 El escudo del IPET Nº 249 pertenece al colegio.
 
-## 🎨 Resumen de la adaptación
+## 🎨¡ Resumen de la adaptación
 
 **Identidad visual del colegio**
 - Paleta institucional: **bordó `#7B1E3A`**, **amarillo `#F2C200`**, **rojo `#C8102E`** y **blanco**. Las variables están definidas en `css/school-theme.css`.
